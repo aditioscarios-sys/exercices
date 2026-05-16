@@ -41,7 +41,7 @@ a {
 }
 
 .navbar .logo a {
-    font-size: 1.5rem;
+    font-size: 1.8rem;
     font-weight: bold;
 }
 
@@ -128,7 +128,7 @@ a:hover {
     }
 }
 
-/* ===== STYLES GÉNÉRAUX POUR LES SECTIONS ===== */
+/* STYLES GÉNÉRAUX POUR LES SECTIONS */
 * {
     margin: 0;
     padding: 0;
@@ -151,7 +151,7 @@ body {
     padding: 0 20px;
 }
 
-/* ===== SECTION HERO ===== */
+/* SECTION HERO */
 .hero {
     padding: 5rem 0;
     text-align: center;
@@ -188,7 +188,7 @@ body {
     background: #e66a00;
 }
 
-/* ===== SECTION TARIFS ===== */
+/* SECTION TARIFS */
 .tarifs {
     padding: 4rem 0;
     background: rgba(15, 23, 42, 0.9);
@@ -316,7 +316,7 @@ body {
     color: #94a3b8;
 }
 
-/* ===== SECTION TÉMOIGNAGES ===== */
+/* SECTION TÉMOIGNAGES */
 .temoignages {
     padding: 4rem 0;
     background: rgba(15, 23, 42, 0.9);
@@ -355,7 +355,7 @@ body {
     font-size: 0.85rem;
 }
 
-/* ===== SECTION FAQ ===== */
+/* SECTION FAQ */
 .faq {
     padding: 4rem 0;
     background: #0f172a;
@@ -383,7 +383,7 @@ body {
     color: #94a3b8;
 }
 
-/* ===== FOOTER ===== */
+/* FOOTER */
 footer {
     background: #0a0f1c;
     color: #94a3b8;
