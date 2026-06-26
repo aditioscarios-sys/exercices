@@ -1,181 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <meta name="description" content="I'm creating a navbar">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Navbar</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTau02KsR1rt9E7MOy0TZ8Fn1vASUUrPYOsvidJwlQv4A&s=10" type="image/x-icon">
+    <title>Creat a navbar</title>
     <link rel="stylesheet" href="style.css">
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Trirong">
 </head>
 <body>
-    <nav class="navbar">
-        <div id="nav-logo">
-            <h2>Logo</h2>
-        </div>
-        <div class="nav-links" id="nav-links">
-            <a href="#">Comment ça marche ?</a>
-            <a href="#">Tarifs</a>
-            <a href="#">Documentation</a>
-            <a href="#">FAQs</a>
-            <a href="#">Contact</a>
-        </div>
+    <header>
+        <nav class="navbar">
+  <div class="logo">
+    <img src="blob:https://gemini.google.com/c7a769c4-db06-44d8-88c6-d5231b2a011d" alt="logo">
+  </div>
+  <ul class="nav-links">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+  <div class="auth-buttons">
+    <a href="login.html" class="btn btn-login">Log In</a>
+    <a href="signup.html" class="btn btn-signup">Sign Up</a>
+  </div>
+</nav>
 
-        <div class="buttons">
-            <a href="#" class="action-button pro">Me connecter</a>
-            <a href="#" class="action-button">Inscription</a>
-        </div>
-        <div class="burger-menu-button">
-            <i class="fa-solid fa-bars"></i>
-
-        </div>
-        
-    </nav>
-
-    <!-- SECTION HERO -->
-    <section class="hero">
-        <div class="container">
-            <h1>Acceptez les paiements <span class="highlight">Mobile Money</span> simplement</h1>
-            <p>La solution tout-en-un pour les PME africaines. Mobile Money, carte bancaire, et plus.</p>
-            <a href="#" class="btn-large">Commencer gratuitement</a>
-        </div>
-    </section>
-
-    <!-- SECTION TARIFS -->
-    <section class="tarifs">
-        <div class="container">
-            <h2 class="section-title">Nos Tarifs</h2>
-            <p class="section-subtitle">Une tarification simple et accessible à tous</p>
-            
-            <div class="tarifs-grid">
-                <div class="carte-tarif">
-                    <h3>Mobile Money</h3>
-                    <p class="pays">Bénin · Cameroun · Sénégal · Burkina · RDC</p>
-                    <p class="prix">1% <span>/ transaction</span></p>
-                    <a href="#" class="btn-outline">Commencer</a>
-                </div>
-                <div class="carte-tarif">
-                    <h3>Carte Bancaire</h3>
-                    <p class="pays">VISA · Mastercard</p>
-                    <p class="prix">1.8% <span>/ transaction</span></p>
-                    <span class="badge">Bientôt</span>
-                </div>
-                <div class="carte-tarif">
-                    <h3>Débit Direct</h3>
-                    <p class="pays">BAXI (Nigeria)</p>
-                    <p class="prix">0.5% <span>/ transaction</span></p>
-                    <a href="#" class="btn-outline">Commencer</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- SECTION SERVICES -->
-    <section class="services">
-        <div class="container">
-            <h2 class="section-title">Nos services</h2>
-            <p class="section-subtitle">Des solutions sur mesure pour votre entreprise</p>
-            
-            <div class="services-grid">
-                <div class="service-card">
-                    <div class="icon">🔒</div>
-                    <h3>Paiements sécurisés</h3>
-                    <p>Cryptage avancé pour protéger les données de vos clients.</p>
-                </div>
-                <div class="service-card">
-                    <div class="icon">📊</div>
-                    <h3>Gestion simplifiée</h3>
-                    <p>Tableau de bord intuitif pour suivre vos transactions.</p>
-                </div>
-                <div class="service-card">
-                    <div class="icon">⚡</div>
-                    <h3>Intégration facile</h3>
-                    <p>API flexible et documentation complète.</p>
-                </div>
-                <div class="service-card">
-                    <div class="icon">🎯</div>
-                    <h3>Solutions sur mesure</h3>
-                    <p>Adapté à votre secteur d'activité.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- SECTION TÉMOIGNAGES -->
-    <section class="temoignages">
-        <div class="container">
-            <h2 class="section-title">Ils nous font confiance</h2>
-            <div class="temoignages-grid">
-                <div class="temoignage-card">
-                    <p>"Excellent produit ! Très facile à intégrer."</p>
-                    <h4>Bob Dupont</h4>
-                    <span>Directeur Technique</span>
-                </div>
-                <div class="temoignage-card">
-                    <p>"Le support est réactif et les reversements rapides."</p>
-                    <h4>Amara Diallo</h4>
-                    <span>E-commerçant</span>
-                </div>
-                <div class="temoignage-card">
-                    <p>"La meilleure solution Mobile Money du marché."</p>
-                    <h4>Fatou Ndiaye</h4>
-                    <span>PME Digitale</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- SECTION FAQ -->
-    <section class="faq">
-        <div class="container">
-            <h2 class="section-title">Questions fréquentes</h2>
-            <div class="faq-list">
-                <div class="faq-item">
-                    <div class="faq-question">Comment créer un compte ?</div>
-                    <div class="faq-reponse">Rendez-vous sur cashchap.com, cliquez sur "S'inscrire", remplissez le formulaire et vérifiez votre email.</div>
-                </div>
-                <div class="faq-item">
-                    <div class="faq-question">Quels sont les frais de reversement ?</div>
-                    <div class="faq-reponse">Les reversements Mobile Money sont gratuits. Des frais fixes s'appliquent pour les comptes bancaires.</div>
-                </div>
-                <div class="faq-item">
-                    <div class="faq-question">Puis-je annuler une transaction ?</div>
-                    <div class="faq-reponse">Non, une fois initiée, une transaction ne peut pas être annulée.</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- FOOTER (CONTACT + PIED DE PAGE) -->
-    <footer>
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-col">
-                    <h3>CashChap</h3>
-                    <p>Agrégateur de paiement Mobile Money pour les PME africaines.</p>
-                </div>
-                <div class="footer-col">
-                    <h4>Contact</h4>
-                    <p>Bénin-Cotonou, Von après MTN Jerico</p>
-                    <p>support@cashchap.com</p>
-                    <p>+229 90 00 00 00</p>
-                </div>
-                <div class="footer-col">
-                    <h4>Horaires</h4>
-                    <p>Lundi-Vendredi: 07h - 22h</p>
-                    <p>Samedi: 09h - 18h</p>
-                    <p>Dimanche: Fermé</p>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2025 CashChap. Tous droits réservés.</p>
-            </div>
-        </div>
-    </footer>
-
-    <script src="index.js"></script>
+    </header>
+    
 </body>
 </html>
